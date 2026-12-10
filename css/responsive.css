@@ -18,6 +18,12 @@
     :root {
         --section-padding: 80px 0;
     }
+
+    /* A mouse scroll hint means nothing on a touch screen, and the taller
+       hero (portrait + CTA buttons) pushes it on top of the buttons. */
+    .scroll-indicator {
+        display: none;
+    }
     
     /* Navbar */
     .hamburger {
