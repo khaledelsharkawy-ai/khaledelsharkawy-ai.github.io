@@ -70,7 +70,11 @@ const translations = {
         contact_email: "Email",
         contact_phone: "Phone / WhatsApp",
         
-        footer_text: "Designed and built with precision."
+        footer_text: "Designed and built with precision.",
+        teach_title: "Teaching",
+        teach_lead: "I teach a C++ programming course for students starting out in programming. I am the instructor: I prepare the material and teach every session myself.",
+        teach_body: "The course covers C++ programming fundamentals, data structures and algorithms, problem solving and logic, hands-on coding and project work, Git and GitHub, an introduction to competitive programming, and preparation for freelancing, CV writing and technical interviews.",
+        teach_status: "Currently running.",
         cert_title: "Certifications",
         cert_1: "HCCDA-Tech Essentials Course",
         cert_1_desc: "Huawei ICT Academy-Egypt · July 2026",
@@ -154,7 +158,11 @@ const translations = {
         contact_email: "البريد الإلكتروني",
         contact_phone: "الهاتف / واتساب",
         
-        footer_text: "صُمم وبُني بدقة وإتقان."
+        footer_text: "صُمم وبُني بدقة وإتقان.",
+        teach_title: "التدريس",
+        teach_lead: "أدرّس دورة في برمجة C++ للطلاب الذين يبدؤون تعلّم البرمجة. أنا المدرّب: أُعدّ المادة وأشرح كل محاضرة بنفسي.",
+        teach_body: "تشمل الدورة أساسيات لغة C++، وهياكل البيانات والخوارزميات، وحل المشكلات والتفكير المنطقي، والتدريب العملي على الكتابة وبناء مشروع، وGit وGitHub، ومقدمة في البرمجة التنافسية، والتحضير للعمل الحر وكتابة السيرة الذاتية والمقابلات التقنية.",
+        teach_status: "الدورة جارية الآن.",
         cert_title: "الشهادات",
         cert_1: "دورة HCCDA – Tech Essentials",
         cert_1_desc: "Huawei ICT Academy-Egypt · يوليو 2026",
