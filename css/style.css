@@ -908,3 +908,25 @@ a.btn.btn-whatsapp,
 .contact-cta .btn i {
     margin-inline-end: 8px;
 }
+
+/* ---- CTA button layout: guaranteed gap between icon and label ---- */
+.hero-cta .btn,
+.contact-cta .btn,
+.btn.btn-whatsapp {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.hero-cta .btn i,
+.contact-cta .btn i,
+.btn.btn-whatsapp i {
+    margin: 0 !important;
+    line-height: 1;
+}
+@media (max-width: 480px) {
+    .hero-cta .btn,
+    .contact-cta .btn {
+        gap: 12px;
+    }
+}
