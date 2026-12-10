@@ -837,9 +837,9 @@ footer p {
 
 /* ---- Contact call to action (added) ---- */
 .btn-whatsapp {
-    background: var(--accent);
+    background: var(--accent-primary);
     color: #071018 !important;
-    border-color: var(--accent);
+    border-color: var(--accent-primary);
     font-weight: 700;
 }
 .btn-whatsapp:hover {
@@ -848,12 +848,12 @@ footer p {
 }
 .btn-ghost {
     background: transparent;
-    color: var(--text-secondary, #b8c2cc);
+    color: var(--text-secondary);
     border: 1px solid rgba(255, 255, 255, 0.14);
 }
 .btn-ghost:hover {
-    color: var(--accent);
-    border-color: var(--accent);
+    color: var(--accent-primary);
+    border-color: var(--accent-primary);
 }
 .hero-cta-secondary {
     margin-top: 14px;
