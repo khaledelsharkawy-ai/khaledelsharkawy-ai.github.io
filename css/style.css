@@ -899,3 +899,12 @@ a.btn.btn-whatsapp,
     .contact-cta { flex-direction: column; align-items: stretch; }
     .contact-cta .btn { width: 100%; text-align: center; }
 }
+
+/* ---- spacing between button icon and label (added) ---- */
+.btn i {
+    margin-inline-end: 8px;
+}
+.btn.btn-whatsapp i,
+.contact-cta .btn i {
+    margin-inline-end: 8px;
+}
