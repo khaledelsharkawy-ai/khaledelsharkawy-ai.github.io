@@ -71,6 +71,17 @@ const translations = {
         contact_phone: "Phone / WhatsApp",
         
         footer_text: "Designed and built with precision."
+        cert_title: "Certifications",
+        cert_1: "HCCDA-Tech Essentials Course",
+        cert_1_desc: "Huawei ICT Academy-Egypt · July 2026",
+        cert_2: "Computer Vision Summer Training Program",
+        cert_2_desc: "National Telecommunication Institute (NTI) with ITIDA · September 2026",
+        cert_3: "Cyber Security Training Certificate",
+        cert_3_desc: "Information Technology Institute (ITI) · August 2026 · 132 training hours",
+        cert_4: "Data Engineering Training Program",
+        cert_4_desc: "Information Technology Institute (ITI) · September 2025",
+        cert_5: "Mobile Networks Specialist",
+        cert_5_desc: "Information Technology Institute (ITI) · August 2024",
     },
     ar: {
         nav_home: "الرئيسية",
@@ -144,6 +155,17 @@ const translations = {
         contact_phone: "الهاتف / واتساب",
         
         footer_text: "صُمم وبُني بدقة وإتقان."
+        cert_title: "الشهادات",
+        cert_1: "دورة HCCDA – Tech Essentials",
+        cert_1_desc: "Huawei ICT Academy-Egypt · يوليو 2026",
+        cert_2: "برنامج التدريب الصيفي في الرؤية الحاسوبية",
+        cert_2_desc: "المعهد القومي للاتصالات (NTI) بالتعاون مع ITIDA · سبتمبر 2026",
+        cert_3: "شهادة تدريب الأمن السيبراني",
+        cert_3_desc: "معهد تكنولوجيا المعلومات (ITI) · أغسطس 2026 · 132 ساعة تدريب",
+        cert_4: "برنامج تدريب هندسة البيانات",
+        cert_4_desc: "معهد تكنولوجيا المعلومات (ITI) · سبتمبر 2025",
+        cert_5: "أخصائي شبكات الجوال",
+        cert_5_desc: "معهد تكنولوجيا المعلومات (ITI) · أغسطس 2024",
     }
 };
 
