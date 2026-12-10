@@ -48,6 +48,7 @@ footer{padding:1.8rem 0 3rem;color:var(--muted);font-size:.84rem;display:flex;ju
   .when{padding-top:0}
   .contact span{min-width:0;display:block}
   .nav a:not(.lang){display:none}
+  .portrait{max-width:150px}
   .nav{gap:.6rem}
   h1{font-size:2rem}
 }
@@ -57,3 +58,13 @@ html[dir="rtl"] h2{letter-spacing:.03em}
 html[dir="rtl"] h3{letter-spacing:0}
 html[dir="rtl"] .kicker{font-size:1rem}
 html[dir="rtl"] .stack{line-height:1.7}
+
+/* hero portrait */
+.hero{display:grid;grid-template-columns:1fr;gap:1.4rem}
+.hero-text{min-width:0}
+.portrait{width:100%;max-width:190px;height:auto;aspect-ratio:3 / 4;object-fit:cover;border-radius:10px;border:1px solid var(--line);justify-self:start;display:block}
+@media (min-width:40rem){
+  .hero{grid-template-columns:1fr 190px;gap:2.2rem;align-items:start}
+  .hero-text{grid-column:1;grid-row:1}
+  .portrait{grid-column:2;grid-row:1;justify-self:end}
+}
