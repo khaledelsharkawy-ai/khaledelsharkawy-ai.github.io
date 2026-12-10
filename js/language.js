@@ -13,7 +13,7 @@ const translations = {
         hero_desc: "I build intelligent systems that transform complex problems into practical AI-powered solutions.",
         btn_projects: "View My Projects",
         btn_contact: "Contact Me",
-        cta_whatsapp: "Get in touch",
+        cta_whatsapp: "WhatsApp me",
         cta_email: "Email me",
         btn_github: "View on GitHub",
         
@@ -101,7 +101,7 @@ const translations = {
         hero_desc: "أبني أنظمة ذكية تحول المشكلات المعقدة إلى حلول عملية مدعومة بالذكاء الاصطناعي.",
         btn_projects: "شاهد مشاريعي",
         btn_contact: "تواصل معي",
-        cta_whatsapp: "تواصل معي",
+        cta_whatsapp: "راسلني على واتساب",
         cta_email: "أرسل بريدًا",
         btn_github: "عرض على GitHub",
         
