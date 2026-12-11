@@ -9,6 +9,7 @@ const translations = {
         
         hero_greeting: "Hello, I am",
         hero_name: "Khaled Elsharkawy",
+        hero_aka: "Khaled Elsharkawy, also known as Dr Zynx",
         hero_title: "AI Engineer | Computer Vision | Intelligent Automation",
         hero_desc: "I build intelligent systems that transform complex problems into practical AI-powered solutions.",
         btn_projects: "View My Projects",
@@ -97,6 +98,7 @@ const translations = {
         
         hero_greeting: "مرحباً، أنا",
         hero_name: "خالد الشرقاوي",
+        hero_aka: "خالد الشرقاوي، ويُعرف أيضًا باسم Dr Zynx",
         hero_title: "مهندس ذكاء اصطناعي | رؤية حاسوبية | أتمتة ذكية",
         hero_desc: "أبني أنظمة ذكية تحول المشكلات المعقدة إلى حلول عملية مدعومة بالذكاء الاصطناعي.",
         btn_projects: "شاهد مشاريعي",
