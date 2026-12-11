@@ -272,6 +272,12 @@ html[dir="rtl"] .btn { font-family: var(--font-ar); }
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
+.hero-content .aka {
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+    letter-spacing: 0.5px;
+    margin: 0 0 14px 0;
+}
 .hero-content .title {
     font-size: clamp(1.2rem, 3vw, 1.8rem);
     color: var(--text-secondary);
