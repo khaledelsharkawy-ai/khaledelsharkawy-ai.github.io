@@ -223,11 +223,17 @@ document.addEventListener('DOMContentLoaded', () => {
     const langBtn = document.getElementById('lang-switch');
     if (langBtn) {
         langBtn.addEventListener('click', () => {
+            // Bilingual pages declare where the other language lives.
+            const altUrl = document.documentElement.getAttribute('data-alt-lang-url');
+            if (altUrl) {
+                window.location.href = altUrl;
+                return;
+            }
             const newLang = currentLang === 'en' ? 'ar' : 'en';
             setLanguage(newLang);
         });
     }
     
     // Init language
-    setLanguage('en');
+    setLanguage(window.__FORCE_LANG || 'en');
 });
