@@ -30,7 +30,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/css/main.css?v=2">
+    <link rel="stylesheet" href="/css/main.css?v=1">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2308090A'/%3E%3Ctext x='32' y='44' font-family='system-ui,sans-serif' font-size='26' font-weight='700' fill='%233FD9BE' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
 
     <script type="application/ld+json">
@@ -127,16 +127,16 @@
     {
       "@type": "SoftwareSourceCode",
       "@id": "https://khaledelsharkawy-ai.github.io/ar/#xray",
-      "name": "تجزئة صور الأشعة",
-      "description": "مسار من مرحلتين: U-Net يجزّئ حقول الرئة، ثم DenseNet121 يصنّف الرئتين المعزولتين، داخل واجهة، ومنشور كتجربة حيّة.",
-      "url": "https://github.com/khaledelsharkawy-ai/X-Ray-Segmentation",
-      "author": {
-        "@id": "https://khaledelsharkawy-ai.github.io/#person"
-      },
+      "name": "X-Ray Segmentation",
+      "description": "U-Net lung segmentation followed by DenseNet121 classification of the isolated lungs, with a Streamlit demo.",
       "codeRepository": "https://github.com/khaledelsharkawy-ai/X-Ray-Segmentation",
+      "url": "https://x-ray-segmentation-kwqfbt6xtknsxy4k9i9mfu.streamlit.app/",
       "programmingLanguage": [
         "Python"
-      ]
+      ],
+      "author": {
+        "@id": "https://khaledelsharkawy-ai.github.io/#person"
+      }
     }
   ]
 }
@@ -150,12 +150,11 @@
             <a class="brand" href="#top">KH<span>.</span>AI</a>
             <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="القائمة"><svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 4h12M2 8h12M2 12h12"/></svg></button>
             <nav class="nav" id="primary-nav" aria-label="القائمة">
-                    <a href="#work">الأعمال</a>
-                    <a href="#about">نبذة</a>
+                    <a href="#work">المنتجات</a>
+                    <a href="#projects">المشاريع</a>
                     <a href="#experience">الخبرة</a>
+                    <a href="#teaching">التدريس</a>
                     <a href="#skills">المهارات</a>
-                    <a href="#certifications">الشهادات</a>
-                    <a href="#services">الخدمات</a>
                     <a href="#contact">تواصل</a>
             </nav>
             <div class="header-tools">
@@ -218,10 +217,10 @@
             <div class="wrap">
                 <div class="section-head">
                     <div>
-                        <p class="kicker">٠٢ — الأعمال</p>
-                        <h2>منتجات وأنظمة مختارة</h2>
+                        <p class="kicker">٠٢ — منتجات مختارة</p>
+                        <h2>منتجات أعمل على بنائها</h2>
                     </div>
-                    <p>أربعة مشاريع، مع المشكلة والطريقة وما فعلته أنا في كل واحد منها بالضبط. لا شيء هنا نموذج وهمي.</p>
+                    <p>ثلاثة منتجات، مع المشكلة والطريقة وما فعلته أنا في كل واحد. اثنان منها تحت التطوير وأقول ذلك صراحةً.</p>
                 </div>
 
                 <article class="case reveal" id="nabda">
@@ -236,8 +235,9 @@
                             <div><dt>المشكلة</dt><dd>عيادة صغيرة تدير يومها بين أوراق وواتساب وذاكرة. المواعيد وملفات المرضى والروشتات موزّعة على ثلاثة أماكن، ولا يوجد ما يمكن مراجعته، والطبيب يقضي المساء في الأوراق.</dd></div>
                             <div><dt>الطريقة</dt><dd>نبضة منصة عيادات متعددة المستأجرين: المواعيد وملفات المرضى وملاحظات الكشف والروشتات في مكان واحد، بواجهة عربية أولاً، مع مساعدة ذكاء اصطناعي تكتب مسودة الملاحظة ويبقى الطبيب هو من يعتمدها.</dd></div>
                             <div><dt>دوري</dt><dd>صممت المنتج وبنيت المنصة: نموذج بيانات متعدد المستأجرين بعزل صفوف لكل عيادة، والواجهة العربية، ومسار التوثيق بالذكاء الاصطناعي حيث يبقى كل ناتج مسودة حتى يعتمدها الطبيب.</dd></div>
+                            
                         </dl>
-                        <div class="case-links"><a href="https://nabda-portal.onrender.com/ar" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 3h7v7M13 3 6.5 9.5M12 10.5V13H3V4h2.5"/></svg> المنتج المباشر (عربي)</a></div>
+                        <div class="case-links"><a href="https://nabda-portal.onrender.com/ar" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 3h7v7M13 3 6.5 9.5M12 10.5V13H3V4h2.5"/></svg> موقع المنتج (عربي)</a></div>
                     </div>
                 </article>
 
@@ -253,6 +253,7 @@
                             <div><dt>المشكلة</dt><dd>تُتابع أنشطة الطلاب والحضور يدوياً، فلا يرى أحد الأداء الحقيقي للمجموعة إلا بعد انتهاء الترم.</dd></div>
                             <div><dt>الطريقة</dt><dd>مساعد وكيلي لعمليات الطلاب: استدعاء أدوات وأتمتة لسير العمل على بيانات الحضور والأداء، وتوصيل عبر واتساب، وصلاحيات حسب الدور، وخطوة موافقة بشرية قبل إرسال أي شيء.</dd></div>
                             <div><dt>دوري</dt><dd>مشروع جماعي. المستودع خاص، لذلك تعرض هذه الصفحة النظام دون رابط.</dd></div>
+                            
                         </dl>
                         
                     </div>
@@ -260,45 +261,41 @@
 
                 <article class="case reveal" id="zynx">
                     <div class="case-aside">
-                        <span class="status is-private">تطوير مستمر</span>
+                        <span class="status is-private">تطوير مستمر — لم يُصدر بعد</span>
                         <h3>ZYNX</h3>
-                        <ul class="case-tags"><li>تطبيق سطح مكتب</li><li>هندسة برمجيات</li><li>اختبارات آلية</li><li>نسخ احتياطي مشفّر</li></ul>
-                        <p class="note">المستودع خاص. لقطات الشاشة متاحة عند الطلب.</p>
+                        <ul class="case-tags"><li>.NET 10 WPF</li><li>SQLite</li><li>يعمل بلا إنترنت</li><li>عربي وإنجليزي RTL</li><li>أكثر من ٢٤٠ اختباراً آلياً</li></ul>
+                        <p class="note">المستودع خاص. تحت التطوير ولم يُصدر بعد.</p>
                     </div>
                     <div class="case-body">
                         <dl>
-                            <div><dt>المشكلة</dt><dd>نقطة بيع في محل تحتاج نظاماً يعمل بلا إنترنت، بالعربية، ويصمد أمام انقطاع الكهرباء أو تعطّل الجهاز دون فقد مبيعات اليوم.</dd></div>
-                            <div><dt>الطريقة</dt><dd>نظام نقاط بيع لسطح مكتب ويندوز: المنتجات والمبيعات والورديات والتقارير في تطبيق محلي واحد، مبني كحل معياري مع مجموعة اختبارات آلية ونسخ احتياطي تلقائي مشفّر.</dd></div>
-                            <div><dt>دوري</dt><dd>صممت الهندسة وبنيت النظام من أوله لآخره: نموذج النطاق، وواجهة سطح المكتب، ومجموعة الاختبارات، وطبقة النسخ الاحتياطي.</dd></div>
+                            <div><dt>المشكلة</dt><dd>نقطة بيع في محل تحتاج نظاماً يعمل بلا إنترنت إطلاقاً، بالعربية أو الإنجليزية، ولا يفقد مبيعات اليوم عند إعادة تشغيل الجهاز.</dd></div>
+                            <div><dt>الطريقة</dt><dd>نظام نقاط بيع لسطح مكتب ويندوز مبني كـ١٨ مشروعاً في حل واحد: .NET 10 WPF على قاعدة SQLite محلية، يعمل بلا إنترنت مع تنشيط مفتاح ترخيص دون اتصال، و٣٧ شاشة بالعربية والإنجليزية بدعم RTL كامل، ونسخ احتياطي تلقائي مشفّر.</dd></div>
+                            <div><dt>دوري</dt><dd>صممت الهندسة وبنيت النظام من أوله لآخره، وخلفه أكثر من ٢٤٠ اختباراً آلياً.</dd></div>
+                            <div><dt>النطاق</dt><dd><ul class="scope-list"><li>مبيعات بدفعات مقسّمة</li><li>مرتجعات</li><li>مخزون بدفتر حركة وجرد</li><li>مشتريات ومستحقات الموردين</li><li>آجل العملاء وكشوف الحساب</li><li>صيانة</li><li>ورديات نقدية وتسوية الدرج</li><li>تقارير</li></ul></dd></div>
                         </dl>
                         
                     </div>
                 </article>
 
-                <article class="case reveal" id="xray">
-                    <div class="case-aside">
-                        <span class="status">مشروع عام</span>
-                        <h3>تجزئة صور الأشعة</h3>
-                        <ul class="case-tags"><li>رؤية حاسوبية</li><li>تصوير طبي</li><li>U-Net</li><li>DenseNet121</li><li>Streamlit</li></ul>
-                        
-                    </div>
-                    <div class="case-body">
-                        <dl>
-                            <div><dt>المشكلة</dt><dd>تحليل أشعة الصدر يتوقف عادة عند دفتر تجارب ينتج قناعاً. لا شيء يمكن للطبيب فتحه، ولا شيء يحوّل القناع إلى قرار.</dd></div>
-                            <div><dt>الطريقة</dt><dd>مسار من مرحلتين: U-Net يجزّئ حقول الرئة، ثم DenseNet121 يصنّف الرئتين المعزولتين، داخل واجهة، ومنشور كتجربة حيّة.</dd></div>
-                            <div><dt>دوري</dt><dd>دوري كان الواجهة الرسومية والنشر، حتى يصبح النموذج قابلاً للاستخدام لا للتدريب فقط.</dd></div>
-                        </dl>
-                        <div class="case-links"><a href="https://github.com/khaledelsharkawy-ai/X-Ray-Segmentation"><svg viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg> المستودع</a><a href="https://x-ray-segmentation-kwqfbt6xtknsxy4k9i9mfu.streamlit.app/" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 3h7v7M13 3 6.5 9.5M12 10.5V13H3V4h2.5"/></svg> التجربة المباشرة</a></div>
-                    </div>
-                </article>
+            </div>
+        </section>
 
-                <div class="section-head" style="margin-block-start: var(--space-7);">
+        <section class="section" id="projects">
+            <div class="wrap">
+                <div class="section-head">
                     <div>
-                        <h2>مشاريع أخرى</h2>
+                        <p class="kicker">٠٣ — مشاريع أكاديمية</p>
+                        <h2>مشاريع أكاديمية وبحثية</h2>
                     </div>
-                    <p>أعمال أصغر، لكنها عامة ولي أيضاً.</p>
+                    <p>أعمال الجامعة والتدريب، وكلها عامة.</p>
                 </div>
                 <div class="grid-cards">
+
+                    <article class="card">
+                        <h3>تجزئة صور الأشعة</h3>
+                        <p>U-Net يجزّئ حقول الرئة، ثم DenseNet121 يصنّف الرئتين المعزولتين. بنيت الواجهة والنشر.</p>
+                        <a class="card-link" href="https://github.com/khaledelsharkawy-ai/X-Ray-Segmentation" target="_blank" rel="noopener">المستودع &#8599;</a> <a class="card-link" href="https://x-ray-segmentation-kwqfbt6xtknsxy4k9i9mfu.streamlit.app/" target="_blank" rel="noopener">تجربة &#8599;</a>
+                    </article>
 
                     <article class="card">
                         <h3>كشف التسلل الشبكي</h3>
@@ -319,10 +316,10 @@
             <div class="wrap">
                 <div class="section-head">
                     <div>
-                        <p class="kicker">٠٣ — الخبرة</p>
-                        <h2>التدريس والتدريب</h2>
+                        <p class="kicker">٠٤ — الخبرة المهنية</p>
+                        <h2>الخبرة المهنية</h2>
                     </div>
-                    <p>أُدرّس كما أبني: أشرح السبب، ثم أجعله يعمل.</p>
+                    <p>أدوار خارج الفصل.</p>
                 </div>
                 <ul class="timeline">
 
@@ -334,6 +331,20 @@
                             <p>جلسات تقنية وتدريب للطلاب في لجنة الذكاء الاصطناعي: كيف تُبنى النماذج وتُقيَّم وتُنشر، لا كيف تُدرَّب فقط.</p>
                         </div>
                     </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section" id="teaching">
+            <div class="wrap">
+                <div class="section-head">
+                    <div>
+                        <p class="kicker">٠٥ — خبرة التدريس</p>
+                        <h2>خبرة التدريس</h2>
+                    </div>
+                    <p>أُدرّس كما أبني: أشرح السبب، ثم أجعله يعمل.</p>
+                </div>
+                <ul class="timeline">
 
                     <li>
                         <div class="when">جارٍ حالياً</div>
@@ -360,7 +371,7 @@
             <div class="wrap">
                 <div class="section-head">
                     <div>
-                        <p class="kicker">٠٤ — المهارات</p>
+                        <p class="kicker">٠٦ — المهارات</p>
                         <h2>ما أعمل به</h2>
                     </div>
                     <p>أدوات استخدمتها في مشاريع حقيقية، لا قائمة بكل ما هو موجود.</p>
@@ -394,7 +405,7 @@
             <div class="wrap">
                 <div class="section-head">
                     <div>
-                        <p class="kicker">٠٥ — الشهادات</p>
+                        <p class="kicker">٠٧ — الشهادات</p>
                         <h2>الشهادات والتعليم</h2>
                     </div>
                     <p>تدريب مكتمل، مع الجهة والتاريخ.</p>
@@ -416,7 +427,7 @@
                         <li>
                             <span class="name">تدريب الأمن السيبراني</span>
                             <span class="issuer">معهد تكنولوجيا المعلومات — ١٣٢ ساعة</span>
-                            <span class="date">أغسطس ٢٠٢٦</span>
+                            <span class="date">١٦ سبتمبر ٢٠٢٦</span>
                         </li>
 
                         <li>
@@ -444,7 +455,7 @@
             <div class="wrap">
                 <div class="section-head">
                     <div>
-                        <p class="kicker">٠٦ — الخدمات</p>
+                        <p class="kicker">٠٨ — الخدمات</p>
                         <h2>ما أستطيع بناءه لك</h2>
                     </div>
                     <p>أعمال أتولاها بنفسي. وإن لم تكن مناسبة، سأقول ذلك.</p>
@@ -487,7 +498,7 @@
         <section class="section" id="contact">
             <div class="wrap contact-grid">
                 <div>
-                    <p class="kicker">٠٧ — التواصل</p>
+                    <p class="kicker">٠٩ — التواصل</p>
                     <h2>لنبنِ شيئاً يعمل فعلاً</h2>
                     <p>متاح لأعمال هندسة الذكاء الاصطناعي، وبناء المنتجات، والتدريس. أسرع طريق هو واتساب أو البريد.</p>
                     <div class="hero-actions">
