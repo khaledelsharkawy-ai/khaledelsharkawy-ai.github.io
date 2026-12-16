@@ -30,7 +30,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/css/main.css?v=2">
+    <link rel="stylesheet" href="/css/main.css?v=1">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2308090A'/%3E%3Ctext x='32' y='44' font-family='system-ui,sans-serif' font-size='26' font-weight='700' fill='%233FD9BE' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
 
     <script type="application/ld+json">
@@ -128,15 +128,15 @@
       "@type": "SoftwareSourceCode",
       "@id": "https://khaledelsharkawy-ai.github.io/#xray",
       "name": "X-Ray Segmentation",
-      "description": "A two-stage pipeline: U-Net segments the lung fields, then DenseNet121 classifies the isolated lungs, wrapped in an interface and deployed as a live demo.",
-      "url": "https://github.com/khaledelsharkawy-ai/X-Ray-Segmentation",
-      "author": {
-        "@id": "https://khaledelsharkawy-ai.github.io/#person"
-      },
+      "description": "U-Net lung segmentation followed by DenseNet121 classification of the isolated lungs, with a Streamlit demo.",
       "codeRepository": "https://github.com/khaledelsharkawy-ai/X-Ray-Segmentation",
+      "url": "https://x-ray-segmentation-kwqfbt6xtknsxy4k9i9mfu.streamlit.app/",
       "programmingLanguage": [
         "Python"
-      ]
+      ],
+      "author": {
+        "@id": "https://khaledelsharkawy-ai.github.io/#person"
+      }
     }
   ]
 }
@@ -151,11 +151,10 @@
             <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Menu"><svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 4h12M2 8h12M2 12h12"/></svg></button>
             <nav class="nav" id="primary-nav" aria-label="Menu">
                     <a href="#work">Work</a>
-                    <a href="#about">About</a>
+                    <a href="#projects">Projects</a>
                     <a href="#experience">Experience</a>
+                    <a href="#teaching">Teaching</a>
                     <a href="#skills">Skills</a>
-                    <a href="#certifications">Certifications</a>
-                    <a href="#services">Services</a>
                     <a href="#contact">Contact</a>
             </nav>
             <div class="header-tools">
@@ -218,10 +217,10 @@
             <div class="wrap">
                 <div class="section-head">
                     <div>
-                        <p class="kicker">02 — Work</p>
-                        <h2>Selected products and systems</h2>
+                        <p class="kicker">02 — Featured products</p>
+                        <h2>Products I am building</h2>
                     </div>
-                    <p>Four projects with the problem, the approach, and exactly what I did on each. Nothing here is a mockup.</p>
+                    <p>Three products, each with the problem, the approach, and exactly what I did. Two are still in development and I say so on each.</p>
                 </div>
 
                 <article class="case reveal" id="nabda">
@@ -236,8 +235,9 @@
                             <div><dt>Problem</dt><dd>A small clinic runs its day across paper files, WhatsApp and memory. Appointments, patient notes and prescriptions live in three different places, nothing is auditable, and the doctor spends the evening on paperwork.</dd></div>
                             <div><dt>Approach</dt><dd>Nabda is a multi-tenant clinic platform: appointments, patient records, consultation notes and prescriptions in one place, Arabic-first, with AI assistance that drafts the clinical note while the doctor remains the one who signs it.</dd></div>
                             <div><dt>My contribution</dt><dd>I designed the product and built the platform: the multi-tenant data model with row-level isolation per clinic, the Arabic interface, and the AI documentation flow where every AI output stays a draft until a doctor approves it.</dd></div>
+                            
                         </dl>
-                        <div class="case-links"><a href="https://nabda-portal.onrender.com/ar" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 3h7v7M13 3 6.5 9.5M12 10.5V13H3V4h2.5"/></svg> Live product (Arabic)</a></div>
+                        <div class="case-links"><a href="https://nabda-portal.onrender.com/ar" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 3h7v7M13 3 6.5 9.5M12 10.5V13H3V4h2.5"/></svg> Product site (Arabic)</a></div>
                     </div>
                 </article>
 
@@ -253,6 +253,7 @@
                             <div><dt>Problem</dt><dd>Student activities and attendance are tracked by hand, so nobody sees how a group is actually performing until the term is already over.</dd></div>
                             <div><dt>Approach</dt><dd>An agentic assistant for student operations: tool calling and workflow automation over attendance and performance data, WhatsApp delivery, role-based access, and a human approval step before anything is sent.</dd></div>
                             <div><dt>My contribution</dt><dd>Team project. The repository is private, so this page describes the system rather than linking it.</dd></div>
+                            
                         </dl>
                         
                     </div>
@@ -260,45 +261,41 @@
 
                 <article class="case reveal" id="zynx">
                     <div class="case-aside">
-                        <span class="status is-private">Active development</span>
+                        <span class="status is-private">Active development — not released</span>
                         <h3>ZYNX</h3>
-                        <ul class="case-tags"><li>Desktop application</li><li>Software architecture</li><li>Automated tests</li><li>Encrypted backups</li></ul>
-                        <p class="note">Private repository. Screenshots on request.</p>
+                        <ul class="case-tags"><li>.NET 10 WPF</li><li>SQLite</li><li>Fully offline</li><li>Arabic + English RTL</li><li>240+ automated tests</li></ul>
+                        <p class="note">Private repository. Under active development, not released.</p>
                     </div>
                     <div class="case-body">
                         <dl>
-                            <div><dt>Problem</dt><dd>A shop counter needs a till that keeps working when the internet does not, in Arabic, and that survives a power cut or a crashed machine without losing a day of sales.</dd></div>
-                            <div><dt>Approach</dt><dd>A Windows desktop point-of-sale system: products, sales, shifts and reporting in one local application, built as a modular solution with an automated test suite and encrypted automatic backups.</dd></div>
-                            <div><dt>My contribution</dt><dd>I designed the architecture and built it end to end: the domain model, the desktop interface, the test suite and the backup layer.</dd></div>
+                            <div><dt>Problem</dt><dd>A shop counter needs a till that keeps working with no internet at all, in Arabic or English, and that does not lose a day of sales when the machine restarts.</dd></div>
+                            <div><dt>Approach</dt><dd>A Windows desktop point-of-sale built as 18 projects in one solution: .NET 10 WPF on a local SQLite database, running fully offline with offline licence-key activation, 37 screens in Arabic and English with full RTL, and encrypted automatic backups.</dd></div>
+                            <div><dt>My contribution</dt><dd>I designed the architecture and built it end to end, with a suite of more than 240 automated tests behind it.</dd></div>
+                            <div><dt>Scope</dt><dd><ul class="scope-list"><li>Sales with split payments</li><li>Returns</li><li>Inventory with ledger and stocktake</li><li>Purchasing and supplier payables</li><li>Customer credit and statements</li><li>Repairs</li><li>Cash shifts and drawer reconciliation</li><li>Reports</li></ul></dd></div>
                         </dl>
                         
                     </div>
                 </article>
 
-                <article class="case reveal" id="xray">
-                    <div class="case-aside">
-                        <span class="status">Public project</span>
-                        <h3>X-Ray Segmentation</h3>
-                        <ul class="case-tags"><li>Computer vision</li><li>Medical imaging</li><li>U-Net</li><li>DenseNet121</li><li>Streamlit</li></ul>
-                        
-                    </div>
-                    <div class="case-body">
-                        <dl>
-                            <div><dt>Problem</dt><dd>Chest X-ray analysis usually stops at a notebook that produces a mask. Nothing a clinician can open, and nothing that turns the mask into a decision.</dd></div>
-                            <div><dt>Approach</dt><dd>A two-stage pipeline: U-Net segments the lung fields, then DenseNet121 classifies the isolated lungs, wrapped in an interface and deployed as a live demo.</dd></div>
-                            <div><dt>My contribution</dt><dd>My part was the graphical interface and the deployment, so the model could be used rather than only trained.</dd></div>
-                        </dl>
-                        <div class="case-links"><a href="https://github.com/khaledelsharkawy-ai/X-Ray-Segmentation"><svg viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg> Repository</a><a href="https://x-ray-segmentation-kwqfbt6xtknsxy4k9i9mfu.streamlit.app/" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 3h7v7M13 3 6.5 9.5M12 10.5V13H3V4h2.5"/></svg> Live demo</a></div>
-                    </div>
-                </article>
+            </div>
+        </section>
 
-                <div class="section-head" style="margin-block-start: var(--space-7);">
+        <section class="section" id="projects">
+            <div class="wrap">
+                <div class="section-head">
                     <div>
-                        <h2>More projects</h2>
+                        <p class="kicker">03 — Academic projects</p>
+                        <h2>Academic and research projects</h2>
                     </div>
-                    <p>Smaller work, still public and still mine.</p>
+                    <p>University and training work, all public.</p>
                 </div>
                 <div class="grid-cards">
+
+                    <article class="card">
+                        <h3>X-Ray Segmentation</h3>
+                        <p>U-Net segments the lung fields, then DenseNet121 classifies the isolated lungs. I built the interface and the deployment.</p>
+                        <a class="card-link" href="https://github.com/khaledelsharkawy-ai/X-Ray-Segmentation" target="_blank" rel="noopener">Repository &#8599;</a> <a class="card-link" href="https://x-ray-segmentation-kwqfbt6xtknsxy4k9i9mfu.streamlit.app/" target="_blank" rel="noopener">Demo &#8599;</a>
+                    </article>
 
                     <article class="card">
                         <h3>Network Intrusion Detection</h3>
@@ -319,10 +316,10 @@
             <div class="wrap">
                 <div class="section-head">
                     <div>
-                        <p class="kicker">03 — Experience</p>
-                        <h2>Teaching and training</h2>
+                        <p class="kicker">04 — Professional experience</p>
+                        <h2>Professional experience</h2>
                     </div>
-                    <p>I teach the same way I build: explain the reasoning, then make it work.</p>
+                    <p>Roles outside the classroom.</p>
                 </div>
                 <ul class="timeline">
 
@@ -334,6 +331,20 @@
                             <p>Technical sessions and training for students in the AI committee: how models are built, evaluated and shipped, not only how they are trained.</p>
                         </div>
                     </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section" id="teaching">
+            <div class="wrap">
+                <div class="section-head">
+                    <div>
+                        <p class="kicker">05 — Teaching experience</p>
+                        <h2>Teaching experience</h2>
+                    </div>
+                    <p>I teach the same way I build: explain the reasoning, then make it work.</p>
+                </div>
+                <ul class="timeline">
 
                     <li>
                         <div class="when">Currently running</div>
@@ -360,7 +371,7 @@
             <div class="wrap">
                 <div class="section-head">
                     <div>
-                        <p class="kicker">04 — Skills</p>
+                        <p class="kicker">06 — Skills</p>
                         <h2>What I work with</h2>
                     </div>
                     <p>Tools I have used on real projects, not a list of everything that exists.</p>
@@ -394,7 +405,7 @@
             <div class="wrap">
                 <div class="section-head">
                     <div>
-                        <p class="kicker">05 — Certifications</p>
+                        <p class="kicker">07 — Certifications</p>
                         <h2>Certifications and education</h2>
                     </div>
                     <p>Training completed, with the issuer and the date.</p>
@@ -416,7 +427,7 @@
                         <li>
                             <span class="name">Cyber Security Training</span>
                             <span class="issuer">ITI — 132 hours</span>
-                            <span class="date">Aug 2026</span>
+                            <span class="date">16 Sep 2026</span>
                         </li>
 
                         <li>
@@ -444,7 +455,7 @@
             <div class="wrap">
                 <div class="section-head">
                     <div>
-                        <p class="kicker">06 — Services</p>
+                        <p class="kicker">08 — Services</p>
                         <h2>What I can build for you</h2>
                     </div>
                     <p>Work I take on directly. If it is not a fit, I will say so.</p>
@@ -487,7 +498,7 @@
         <section class="section" id="contact">
             <div class="wrap contact-grid">
                 <div>
-                    <p class="kicker">07 — Contact</p>
+                    <p class="kicker">09 — Contact</p>
                     <h2>Let&#x27;s build something that ships</h2>
                     <p>Open to AI engineering work, product builds, and teaching. The fastest way to reach me is WhatsApp or email.</p>
                     <div class="hero-actions">
