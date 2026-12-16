@@ -463,6 +463,9 @@ a:not(.btn):hover { color: var(--accent); }
 
 .case-body dd { margin: 0; color: var(--text-soft); }
 
+.scope-list { list-style: none; margin: 0.45rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.scope-list li { font-size: 0.78rem; color: var(--text-soft); border: 1px solid var(--line); border-radius: 999px; padding: 0.24rem 0.6rem; }
+
 .case-links { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-block-start: var(--space-4); }
 
 .case-links a {
