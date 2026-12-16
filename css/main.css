@@ -702,6 +702,15 @@ a:not(.btn):hover { color: var(--accent); }
     .contact-list li { flex-direction: column; align-items: flex-start; gap: 0.2rem; }
 }
 
+
+/* mirror the arrow with the text direction */
+[dir="rtl"] .btn-primary svg { transform: scaleX(-1); }
+
+@media (max-width: 520px) {
+    .eyebrow { font-size: 0.72rem; letter-spacing: 0.1em; }
+    .hero-meta { gap: 0.3rem; font-size: 0.8rem; }
+}
+
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     *,
